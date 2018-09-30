@@ -2,15 +2,17 @@ Welcome to the DNS-Instigator wiki!
 
 Features/Highlights:
 * Full featured caching DNS forwarder/proxy, including prefetching.
-* Filtering based on Domain, IP, Network/Subnet, Number of dots and Regex. Both Requests and Responses.
+* Filtering based on Domain, IP, Network/Subnet, Number of dots and Regex. Both Queries/Requests and Answeris/Responses.
+* Filter based on Queries/Requests or Answers/Responses or Both.
+* Key element is to not "leak" any information based on filtering.
 * TTL Normalization and steering.
-* Request Normalization (block weird/broken reuquests).
+* Query/Request Normalization (block weird/broken requests).
 * RRSET Normalization.
-* Response generations.
-* Round-robin answers and forwarders.
-* Full control on Rebind attacks.
-* CNAME Collapsing. Collapse CNAMEs into Address answer for compactness/simplicity.
-* Minimal Responses.
+* Response Generator (Synthesize Answers/Responses).
+* Round-Robin support for Answers/Responses and Forwarders.
+* Full control on/off Rebinding attacks.
+* CNAME Collapsing. Collapse CNAMEs into Address answers/responses for compactness/simplicity.
+* Minimal Responses (Strip everything except Query and Answer sections of Answers/Responses).
 * Aliasing, Redirecting and Randomization of answers/responses, both filtered and unfiltered.
 * Block IPv4 or IPv6 based requests/replies.
 * Quick-response based on parent-domain responses (parent = NXDOMAIN then sub-domains as well).
