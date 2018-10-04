@@ -17,5 +17,6 @@ Features/Highlights:
 * Aliasing, Redirecting and Randomization of answers/responses, both filtered and unfiltered.
 * Block IPv4 or IPv6 based requests/replies.
 * Quick-response based on parent-domain responses (parent = NXDOMAIN then sub-domains as well).
+* SafeDNS feature for checking A/AAAA answers parallel against multiple forwarders, testing if answers belong to same ASN's.
 
 Work in progress, use at own risk.
