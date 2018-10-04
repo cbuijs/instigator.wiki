@@ -2,7 +2,7 @@ Welcome to the DNS-Instigator wiki!
 
 Features/Highlights:
 * Full featured caching DNS forwarder/proxy, including prefetching.
-* Filtering based on Domain, IP, Network/Subnet, Number of dots and Regex. Both Queries/Requests and Answers/Responses.
+* Filtering based on Domain, IP, Network/Subnet, AS-Numbers, Number of dots and Regex. Both Queries/Requests and Answers/Responses.
 * Filter based on Queries/Requests or Answers/Responses or Both.
 * Key element is to not "leak" any information based on filtering.
 * Key element is to answer as compact as possible Answers/Responses to DNS Clients (But can be Full).
